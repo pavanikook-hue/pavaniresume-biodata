@@ -1,0 +1,239 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5fc;
+    color: #333;
+}
+
+/* Navigation */
+header {
+    background: #172f50;
+    padding: 15px 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: white;
+    font-size: 28px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.nav-links a:hover {
+    color: #e5ad45;
+}
+
+/* Home Section */
+.home {
+    min-height: 480px;
+    padding: 65px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.home-content {
+    max-width: 700px;
+}
+
+.home-content h2 {
+    color: #d49a35;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.home-content h1 {
+    color: #172f50;
+    font-size: 68px;
+    margin-bottom: 25px;
+}
+
+.home-content h3 {
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.home-content p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    background: #172f50;
+    color: white;
+    padding: 17px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.btn:hover {
+    background: #d49a35;
+}
+
+/* Profile Image */
+.home-image img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+/* Portfolio Cards */
+.content {
+    padding: 55px 5%;
+    text-align: center;
+}
+
+.content > h2 {
+    color: #172f50;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    min-height: 250px;
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+    color: #172f50;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.card p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.card a {
+    color: #bd8b2e;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card a:hover {
+    color: #172f50;
+}
+
+/* Other Pages */
+.page-content {
+    padding: 50px 8%;
+    min-height: 450px;
+}
+
+.page-content h1 {
+    color: #172f50;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    background: #172f50;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Back to Top */
+#backToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #172f50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: none;
+    font-size: 14px;
+    z-index: 1000;
+}
+
+#backToTop:hover {
+    background: #d49a35;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 5%;
+    }
+
+    .home-content h1 {
+        font-size: 45px;
+    }
+
+    .home-content h2 {
+        font-size: 26px;
+    }
+
+    .home-content h3 {
+        font-size: 22px;
+    }
+
+    .home-content p {
+        font-size: 17px;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
